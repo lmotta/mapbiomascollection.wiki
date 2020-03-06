@@ -8,11 +8,6 @@ The ***Map Biomas Collection*** add WMS layers from the MapBiomas collection.
 
 ## Steps: ##  
 
-* **Select a year, one or more, of collections :**  
-* **Select a class, one or more:**  
-![alt-text-1](https://github.com/lmotta/mapbiomascollection/blob/master/doc/dockwidget.png "Define collections")  
-
-* **Create the group :**  
-Click 'Create Group' button for add WMS layers inside the group.  
-![alt-text-1](https://github.com/lmotta/mapbiomascollection/blob/master/doc/group_layers.png "Action")  
-
+* **Run plugin**  
+* **Change year or classes**  
+![alt-text-1](https://github.com/lmotta/mapbiomascollection/blob/master/doc/layer_collection.png "Collection layer")  
